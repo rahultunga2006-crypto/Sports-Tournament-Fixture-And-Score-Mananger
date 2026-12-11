@@ -1,0 +1,10 @@
+# Software Versions, Libraries & Dependency Information
+# Project: Round-Robin Tournament Fixture and Points Table Manager (RRTFTPM)
+# Student: Rahul Tunga | Roll No: 1213254654 | Group: A
+#
+# Python Version Required: Python 3.8 or higher (Tested on Python 3.11)
+# External Third-Party Libraries Required: None (0 external packages)
+# Standard Library Modules Used:
+#   - json (JSON serialization and deserialization)
+#   - os (File existence verification)
+#   - itertools (Combinatorial round-robin pairing via itertools.combinations)
